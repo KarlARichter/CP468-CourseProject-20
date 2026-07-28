@@ -1,1 +1,3 @@
-# CP468-CourseProject-20
+# CP468 Final Course Project - Group 20
+Sequence-to-Sequence Modeling - LSTM vs. LLM
+
