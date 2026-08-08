@@ -13,3 +13,6 @@ lstm_eval.csv
 # python cache
 __pycache__/
 *.pyc
+
+#environment (if any)
+venv
