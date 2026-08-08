@@ -1,0 +1,451 @@
+Running Evaluation: gemini-3.1-flash-lite | Variant 0 | k = 0
+
+(Batch 1/4) Processing samples 1 to 5:
+  (1/20)
+    French : Un homme avec un chapeau orange regardant quelque chose.
+    English: A man with an orange hat looking at something.
+  (2/20)
+    French : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+    English: A Boston terrier running on the green grass in front of a white fence.
+  (3/20)
+    French : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+    English: A girl in a karate outfit breaking a stick with a kick.
+  (4/20)
+    French : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+    English: Five people with winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+  (5/20)
+    French : Des gens réparent le toit d'une maison.
+    English: People are repairing the roof of a house.
+
+(Batch 2/4) Processing samples 6 to 10:
+  (6/20)
+    French : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+    English: A man in a light outfit is photographing a group of men wearing dark suits and hats, standing around a woman wearing a strapless dress.
+  (7/20)
+    French : Un groupe de personnes debout devant un igloo.
+    English: A group of people standing in front of an igloo.
+  (8/20)
+    French : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+    English: A boy in a red uniform is trying to avoid being tagged out, while the catcher in a blue outfit is trying to catch him.
+  (9/20)
+    French : Un gars travaille sur un bâtiment.
+    English: A guy is working on a building.
+  (10/20)
+    French : Un homme en gilet est assis dans une chaise et tient des magazines.
+    English: A man in a vest is sitting in a chair and holding magazines.
+
+(Batch 3/4) Processing samples 11 to 15:
+  (11/20)
+    French : Une mère et son jeune fils profitant d'une belle journée dehors.
+    English: A mother and her young son enjoying a beautiful day outside.
+  (12/20)
+    French : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+    English: Men playing volleyball, with one player missing the ball but with their hands still in the air.
+  (13/20)
+    French : Une femme tenant un plat de nourriture dans une cuisine.
+    English: A woman holding a dish of food in a kitchen.
+  (14/20)
+    French : Un homme assis à une table chez lui, en train d'utiliser un outil.
+    English: A man sitting at a table in his home, using a tool.
+  (15/20)
+    French : Trois personnes sont assises dans une grotte.
+    English: Three people are sitting in a cave.
+
+(Batch 4/4) Processing samples 16 to 20:
+  (16/20)
+    French : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+    English: A girl in a denim dress walks on a raised balance beam.
+  (17/20)
+    French : Une blonde donnant la main à un gars dans le sable.
+    English: A blonde woman holding hands with a guy in the sand.
+  (18/20)
+    French : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+    English: A woman in a grey sweater and black cap is standing and waiting in line at a store.
+  (19/20)
+    French : La personne en maillot rayé fait de l'alpinisme.
+    English: The person in the striped swimsuit is rock climbing.
+  (20/20)
+    French : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+    English: Two men are pretending to be statues, while women watch.
+
+Result (Variant 0, k=0) BLEU Score: 57.44
+
+Waiting 30 seconds between experiment runs...
+
+Running Evaluation: gemini-3.1-flash-lite | Variant 0 | k = 3
+
+(Batch 1/4) Processing samples 1 to 5:
+  (1/20)
+    French : Un homme avec un chapeau orange regardant quelque chose.
+    English: A man with an orange hat looking at something.
+  (2/20)
+    French : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+    English: A Boston terrier runs on green grass in front of a white fence.
+  (3/20)
+    French : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+    English: A girl in a karate outfit breaking a stick with a kick.
+  (4/20)
+    French : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+    English: Five people with winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+  (5/20)
+    French : Des gens réparent le toit d'une maison.
+    English: People are repairing the roof of a house.
+
+(Batch 2/4) Processing samples 6 to 10:
+  (6/20)
+    French : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+    English: A man in light clothing is photographing a group of men wearing dark suits and hats, standing around a woman dressed in a strapless gown.
+  (7/20)
+    French : Un groupe de personnes debout devant un igloo.
+    English: A group of people standing in front of an igloo.
+  (8/20)
+    French : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+    English: A boy in a red uniform is trying to avoid getting out at home plate, while the catcher in a blue uniform is trying to tag him out.
+  (9/20)
+    French : Un gars travaille sur un bâtiment.
+    English: A guy is working on a building.
+  (10/20)
+    French : Un homme en gilet est assis dans une chaise et tient des magazines.
+    English: A man in a vest is sitting in a chair and holding magazines.
+
+(Batch 3/4) Processing samples 11 to 15:
+  (11/20)
+    French : Une mère et son jeune fils profitant d'une belle journée dehors.
+    English: A mother and her young son enjoying a beautiful day outside.
+  (12/20)
+    French : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+    English: Men playing volleyball, with one player missing the ball but with their hands still in the air.
+  (13/20)
+    French : Une femme tenant un plat de nourriture dans une cuisine.
+    English: A woman holding a dish of food in a kitchen.
+  (14/20)
+    French : Un homme assis à une table chez lui, en train d'utiliser un outil.
+    English: A man sitting at a table in his home, using a tool.
+  (15/20)
+    French : Trois personnes sont assises dans une grotte.
+    English: Three people are sitting inside a cave.
+
+(Batch 4/4) Processing samples 16 to 20:
+  (16/20)
+    French : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+    English: A girl in a denim dress walks on a raised balance beam.
+  (17/20)
+    French : Une blonde donnant la main à un gars dans le sable.
+    English: A blonde girl holding hands with a guy in the sand.
+  (18/20)
+    French : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+    English: A woman in a grey sweater and a black cap is standing and waiting in line at a store.
+  (19/20)
+    French : La personne en maillot rayé fait de l'alpinisme.
+    English: The person in the striped jersey is rock climbing.
+  (20/20)
+    French : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+    English: Two men are pretending to be statues, while some women watch.
+
+Result (Variant 0, k=3) BLEU Score: 60.50
+
+Waiting 30 seconds between experiment runs...
+
+Running Evaluation: gemini-3.1-flash-lite | Variant 0 | k = 5
+
+(Batch 1/4) Processing samples 1 to 5:
+  (1/20)
+    French : Un homme avec un chapeau orange regardant quelque chose.
+    English: A man with an orange hat looking at something.
+  (2/20)
+    French : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+    English: A Boston terrier is running on the green grass in front of a white fence.
+  (3/20)
+    French : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+    English: A girl in a karate outfit breaking a stick with a kick.
+  (4/20)
+    French : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+    English: Five people in winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+  (5/20)
+    French : Des gens réparent le toit d'une maison.
+    English: People are repairing the roof of a house.
+
+(Batch 2/4) Processing samples 6 to 10:
+  (6/20)
+    French : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+    English: A man in light-colored clothing is photographing a group of men wearing dark suits and hats, standing around a woman dressed in a strapless dress.
+  (7/20)
+    French : Un groupe de personnes debout devant un igloo.
+    English: A group of people standing in front of an igloo.
+  (8/20)
+    French : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+    English: A boy in a red uniform is trying to avoid stepping off the base, while the catcher in blue gear is trying to tag him out.
+  (9/20)
+    French : Un gars travaille sur un bâtiment.
+    English: A guy is working on a building.
+  (10/20)
+    French : Un homme en gilet est assis dans une chaise et tient des magazines.
+    English: A man in a vest is sitting in a chair and holding magazines.
+
+(Batch 3/4) Processing samples 11 to 15:
+  (11/20)
+    French : Une mère et son jeune fils profitant d'une belle journée dehors.
+    English: A mother and her young son enjoying a beautiful day outside.
+  (12/20)
+    French : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+    English: Men playing volleyball, with one player missing the ball but still having his hands in the air.
+  (13/20)
+    French : Une femme tenant un plat de nourriture dans une cuisine.
+    English: A woman holding a dish of food in a kitchen.
+  (14/20)
+    French : Un homme assis à une table chez lui, en train d'utiliser un outil.
+    English: A man sitting at a table in his home, using a tool.
+  (15/20)
+    French : Trois personnes sont assises dans une grotte.
+    English: Three people are sitting in a cave.
+
+(Batch 4/4) Processing samples 16 to 20:
+  (16/20)
+    French : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+    English: A girl in a denim dress is walking on a raised balance beam.
+  (17/20)
+    French : Une blonde donnant la main à un gars dans le sable.
+    English: A blonde woman holding hands with a guy in the sand.
+  (18/20)
+    French : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+    English: A woman in a gray sweater and a black cap is standing in line at a store.
+  (19/20)
+    French : La personne en maillot rayé fait de l'alpinisme.
+    English: The person in the striped jersey is rock climbing.
+  (20/20)
+    French : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+    English: Two men are pretending to be statues, while some women are watching.
+
+Result (Variant 0, k=5) BLEU Score: 58.76
+
+Waiting 30 seconds between experiment runs...
+
+Running Evaluation: gemini-3.1-flash-lite | Variant 1 | k = 0
+
+(Batch 1/4) Processing samples 1 to 5:
+  (1/20)
+    French : Un homme avec un chapeau orange regardant quelque chose.
+    English: A man in an orange hat looking at something.
+  (2/20)
+    French : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+    English: A Boston terrier running on the green grass in front of a white fence.
+  (3/20)
+    French : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+    English: A girl in a karate outfit breaking a stick with a kick.
+  (4/20)
+    French : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+    English: Five people in winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+  (5/20)
+    French : Des gens réparent le toit d'une maison.
+    English: People are repairing the roof of a house.
+
+(Batch 2/4) Processing samples 6 to 10:
+  (6/20)
+    French : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+    English: A man in light-colored clothing is photographing a group of men wearing dark suits and hats, standing around a woman dressed in a strapless dress.
+  (7/20)
+    French : Un groupe de personnes debout devant un igloo.
+    English: A group of people standing in front of an igloo.
+  (8/20)
+    French : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+    English: A boy in a red uniform is trying to avoid stepping off the base, while the catcher in a blue uniform is trying to tag him out.
+  (9/20)
+    French : Un gars travaille sur un bâtiment.
+    English: A guy is working on a building.
+  (10/20)
+    French : Un homme en gilet est assis dans une chaise et tient des magazines.
+    English: A man in a vest is sitting in a chair and holding magazines.
+
+(Batch 3/4) Processing samples 11 to 15:
+  (11/20)
+    French : Une mère et son jeune fils profitant d'une belle journée dehors.
+    English: A mother and her young son enjoying a beautiful day outside.
+  (12/20)
+    French : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+    English: Men playing volleyball, with one player missing the ball but still having his hands in the air.
+  (13/20)
+    French : Une femme tenant un plat de nourriture dans une cuisine.
+    English: A woman holding a dish of food in a kitchen.
+  (14/20)
+    French : Un homme assis à une table chez lui, en train d'utiliser un outil.
+    English: A man sitting at a table in his home, using a tool.
+  (15/20)
+    French : Trois personnes sont assises dans une grotte.
+    English: Three people are sitting in a cave.
+
+(Batch 4/4) Processing samples 16 to 20:
+  (16/20)
+    French : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+    English: A girl in a denim dress walks on a raised balance beam.
+  (17/20)
+    French : Une blonde donnant la main à un gars dans le sable.
+    English: A blonde woman holding hands with a guy in the sand.
+  (18/20)
+    French : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+    English: A woman in a gray sweater and a black cap is standing in line at a store.
+  (19/20)
+    French : La personne en maillot rayé fait de l'alpinisme.
+    English: The person in the striped swimsuit is rock climbing.
+  (20/20)
+    French : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+    English: Two men are pretending to be statues while women watch.
+
+Result (Variant 1, k=0) BLEU Score: 60.50
+
+Waiting 30 seconds between experiment runs...
+
+Running Evaluation: gemini-3.1-flash-lite | Variant 1 | k = 3
+
+(Batch 1/4) Processing samples 1 to 5:
+  (1/20)
+    French : Un homme avec un chapeau orange regardant quelque chose.
+    English: A man wearing an orange hat is looking at something.
+  (2/20)
+    French : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+    English: A Boston Terrier runs on the green grass in front of a white fence.
+  (3/20)
+    French : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+    English: A girl in a karate uniform is breaking a stick with a kick.
+  (4/20)
+    French : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+    English: Five people in winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+  (5/20)
+    French : Des gens réparent le toit d'une maison.
+    English: People are repairing the roof of a house.
+
+(Batch 2/4) Processing samples 6 to 10:
+  (6/20)
+    French : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+    English: A man in light-colored clothing is photographing a group of men in dark suits and hats, standing around a woman wearing a strapless dress.
+  (7/20)
+    French : Un groupe de personnes debout devant un igloo.
+    English: A group of people standing in front of an igloo.
+  (8/20)
+    French : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+    English: A boy in a red uniform is trying to avoid being tagged out, while the catcher in the blue uniform tries to catch him.
+  (9/20)
+    French : Un gars travaille sur un bâtiment.
+    English: A guy is working on a building.
+  (10/20)
+    French : Un homme en gilet est assis dans une chaise et tient des magazines.
+    English: A man in a vest is sitting in a chair and holding magazines.
+
+(Batch 3/4) Processing samples 11 to 15:
+  (11/20)
+    French : Une mère et son jeune fils profitant d'une belle journée dehors.
+    English: A mother and her young son enjoying a beautiful day outside.
+  (12/20)
+    French : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+    English: Men playing volleyball, with one player missing the ball but with their hands still in the air.
+  (13/20)
+    French : Une femme tenant un plat de nourriture dans une cuisine.
+    English: A woman holding a dish of food in a kitchen.
+  (14/20)
+    French : Un homme assis à une table chez lui, en train d'utiliser un outil.
+    English: A man sitting at a table in his home, using a tool.
+  (15/20)
+    French : Trois personnes sont assises dans une grotte.
+    English: Three people are sitting in a cave.
+
+(Batch 4/4) Processing samples 16 to 20:
+  (16/20)
+    French : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+    English: A girl in a denim dress is walking on a raised balance beam.
+  (17/20)
+    French : Une blonde donnant la main à un gars dans le sable.
+    English: A blonde woman holding hands with a guy in the sand.
+  (18/20)
+    French : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+    English: A woman in a gray sweater and a black cap is standing in line at a store.
+  (19/20)
+    French : La personne en maillot rayé fait de l'alpinisme.
+    English: The person in the striped jersey is rock climbing.
+  (20/20)
+    French : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+    English: Two men are pretending to be statues while women watch.
+
+Result (Variant 1, k=3) BLEU Score: 59.97
+
+Waiting 30 seconds between experiment runs...
+
+Running Evaluation: gemini-3.1-flash-lite | Variant 1 | k = 5
+
+(Batch 1/4) Processing samples 1 to 5:
+  (1/20)
+    French : Un homme avec un chapeau orange regardant quelque chose.
+    English: A man with an orange hat is looking at something.
+  (2/20)
+    French : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+    English: A Boston Terrier runs on the green grass in front of a white fence.
+  (3/20)
+    French : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+    English: A girl in a karate uniform breaking a stick with a kick.
+  (4/20)
+    French : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+    English: Five people in winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+  (5/20)
+    French : Des gens réparent le toit d'une maison.
+    English: People are repairing the roof of a house.
+
+(Batch 2/4) Processing samples 6 to 10:
+  (6/20)
+    French : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+    English: A man in light-colored clothing is photographing a group of men wearing dark suits and hats, standing around a woman dressed in a strapless gown.
+  (7/20)
+    French : Un groupe de personnes debout devant un igloo.
+    English: A group of people standing in front of an igloo.
+  (8/20)
+    French : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+    English: A boy in a red uniform is trying to avoid stepping off the base, while the catcher in a blue uniform is trying to tag him.
+  (9/20)
+    French : Un gars travaille sur un bâtiment.
+    English: A guy is working on a building.
+  (10/20)
+    French : Un homme en gilet est assis dans une chaise et tient des magazines.
+    English: A man in a vest is sitting in a chair and holding some magazines.
+
+(Batch 3/4) Processing samples 11 to 15:
+  (11/20)
+    French : Une mère et son jeune fils profitant d'une belle journée dehors.
+    English: A mother and her young son enjoying a beautiful day outside.
+  (12/20)
+    French : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+    English: Men playing volleyball, with one player missing the ball but still having his hands in the air.
+  (13/20)
+    French : Une femme tenant un plat de nourriture dans une cuisine.
+    English: A woman holding a dish of food in a kitchen.
+  (14/20)
+    French : Un homme assis à une table chez lui, en train d'utiliser un outil.
+    English: A man sitting at a table in his home, using a tool.
+  (15/20)
+    French : Trois personnes sont assises dans une grotte.
+    English: Three people are sitting in a cave.
+
+(Batch 4/4) Processing samples 16 to 20:
+  (16/20)
+    French : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+    English: A girl in a denim dress is walking on a raised balance beam.
+  (17/20)
+    French : Une blonde donnant la main à un gars dans le sable.
+    English: A blonde woman holding hands with a guy in the sand.
+  (18/20)
+    French : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+    English: A woman in a gray sweater and a black cap is standing in line at a store.
+  (19/20)
+    French : La personne en maillot rayé fait de l'alpinisme.
+    English: The person in the striped shirt is rock climbing.
+  (20/20)
+    French : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+    English: Two men are pretending to be statues, while some women are watching.
+
+Result (Variant 1, k=5) BLEU Score: 60.41
+
+Waiting 30 seconds between experiment runs...
+
+--------------------------------------------------
+LLM Experiment Comparison
+Shot Count   | Variant 0 (Direct)   | Variant 1 (Persona)
+--------------------------------------------------
+k = 0         | 57.44                | 60.50
+k = 3         | 60.50                | 59.97
+k = 5         | 58.76                | 60.41
