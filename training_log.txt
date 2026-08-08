@@ -1,0 +1,114 @@
+Using device: cuda
+Loading data splits...
+Building vocabularies...
+Source (FR) Vocab Size: 6479
+Target (EN) Vocab Size: 5924
+Total Trainable Parameters: 14,440,484
+No checkpoint found. Starting from scratch...
+
+Starting Training Loop...
+Epoch 01/15 | Time: 1m 26s Saved Best Model
+        Train Loss: 3.282 | Train PPL:  26.641
+         Val. Loss: 3.444 |  Val. PPL:  31.299
+Epoch 02/15 | Time: 1m 28s Saved Best Model
+        Train Loss: 1.913 | Train PPL:   6.772
+         Val. Loss: 3.148 |  Val. PPL:  23.295
+Epoch 03/15 | Time: 1m 30s Saved Best Model
+        Train Loss: 1.492 | Train PPL:   4.444
+         Val. Loss: 3.104 |  Val. PPL:  22.293
+Epoch 04/15 | Time: 1m 29s Saved Best Model
+        Train Loss: 1.276 | Train PPL:   3.583
+         Val. Loss: 3.088 |  Val. PPL:  21.924
+Epoch 05/15 | Time: 1m 27s Saved Best Model
+        Train Loss: 1.145 | Train PPL:   3.143
+         Val. Loss: 3.057 |  Val. PPL:  21.258
+Epoch 06/15 | Time: 1m 30s Saved Best Model
+        Train Loss: 1.056 | Train PPL:   2.874
+         Val. Loss: 3.055 |  Val. PPL:  21.224
+Epoch 07/15 | Time: 1m 39s Saved Best Model
+        Train Loss: 1.027 | Train PPL:   2.792
+         Val. Loss: 3.021 |  Val. PPL:  20.520
+Epoch 08/15 | Time: 1m 35s Saved Best Model
+        Train Loss: 1.018 | Train PPL:   2.766
+         Val. Loss: 3.001 |  Val. PPL:  20.115
+Epoch 09/15 | Time: 1m 37s 
+        Train Loss: 1.012 | Train PPL:   2.751
+         Val. Loss: 3.008 |  Val. PPL:  20.247
+Epoch 10/15 | Time: 1m 38s Saved Best Model
+        Train Loss: 0.994 | Train PPL:   2.703
+         Val. Loss: 2.990 |  Val. PPL:  19.877
+Epoch 11/15 | Time: 1m 40s Saved Best Model
+        Train Loss: 1.059 | Train PPL:   2.883
+         Val. Loss: 2.971 |  Val. PPL:  19.520
+Epoch 12/15 | Time: 1m 39s 
+        Train Loss: 0.989 | Train PPL:   2.689
+         Val. Loss: 2.996 |  Val. PPL:  20.003
+Epoch 13/15 | Time: 1m 34s 
+        Train Loss: 0.927 | Train PPL:   2.526
+         Val. Loss: 3.097 |  Val. PPL:  22.141
+Epoch 14/15 | Time: 1m 35s 
+        Train Loss: 0.894 | Train PPL:   2.445
+         Val. Loss: 3.136 |  Val. PPL:  23.003
+Epoch 15/15 | Time: 1m 35s 
+        Train Loss: 0.842 | Train PPL:   2.321
+         Val. Loss: 3.201 |  Val. PPL:  24.546
+
+Training completed in 23m 34s.
+
+
+
+
+
+[ABLATION STUDY] Training Seq2Seq WITHOUT Attention on device: cuda
+Loading data splits...
+Building vocabularies...
+Total Trainable Parameters (No Attention): 8,579,620
+
+Starting Ablation Training Loop...
+Epoch 01/15 | Time: 0m 54s [Saved Best Ablation Model]
+        Train Loss: 4.194 | Train PPL:  66.316
+         Val. Loss: 4.662 |  Val. PPL: 105.894
+Epoch 02/15 | Time: 0m 56s [Saved Best Ablation Model]
+        Train Loss: 3.294 | Train PPL:  26.963
+         Val. Loss: 4.197 |  Val. PPL:  66.454
+Epoch 03/15 | Time: 0m 55s [Saved Best Ablation Model]
+        Train Loss: 2.896 | Train PPL:  18.093
+         Val. Loss: 3.904 |  Val. PPL:  49.607
+Epoch 04/15 | Time: 0m 55s [Saved Best Ablation Model]
+        Train Loss: 2.643 | Train PPL:  14.060
+         Val. Loss: 3.711 |  Val. PPL:  40.913
+Epoch 05/15 | Time: 0m 55s [Saved Best Ablation Model]
+        Train Loss: 2.463 | Train PPL:  11.740
+         Val. Loss: 3.589 |  Val. PPL:  36.213
+Epoch 06/15 | Time: 0m 55s [Saved Best Ablation Model]
+        Train Loss: 2.322 | Train PPL:  10.199
+         Val. Loss: 3.514 |  Val. PPL:  33.573
+Epoch 07/15 | Time: 0m 55s [Saved Best Ablation Model]
+        Train Loss: 2.218 | Train PPL:   9.187
+         Val. Loss: 3.429 |  Val. PPL:  30.835
+Epoch 08/15 | Time: 0m 54s [Saved Best Ablation Model]
+        Train Loss: 2.138 | Train PPL:   8.485
+         Val. Loss: 3.377 |  Val. PPL:  29.292
+Epoch 09/15 | Time: 0m 54s 
+        Train Loss: 2.071 | Train PPL:   7.935
+         Val. Loss: 3.396 |  Val. PPL:  29.858
+Epoch 10/15 | Time: 0m 45s [Saved Best Ablation Model]
+        Train Loss: 2.029 | Train PPL:   7.603
+         Val. Loss: 3.311 |  Val. PPL:  27.416
+Epoch 11/15 | Time: 0m 53s [Saved Best Ablation Model]
+        Train Loss: 1.991 | Train PPL:   7.320
+         Val. Loss: 3.275 |  Val. PPL:  26.448
+Epoch 12/15 | Time: 0m 51s 
+        Train Loss: 1.908 | Train PPL:   6.739
+         Val. Loss: 3.289 |  Val. PPL:  26.824
+Epoch 13/15 | Time: 0m 55s 
+        Train Loss: 1.814 | Train PPL:   6.133
+         Val. Loss: 3.313 |  Val. PPL:  27.462
+Epoch 14/15 | Time: 0m 51s 
+        Train Loss: 1.732 | Train PPL:   5.649
+         Val. Loss: 3.321 |  Val. PPL:  27.675
+Epoch 15/15 | Time: 0m 48s 
+        Train Loss: 1.661 | Train PPL:   5.267
+         Val. Loss: 3.351 |  Val. PPL:  28.522
+
+Ablation training completed in 13m 28s.
