@@ -2,6 +2,7 @@ import os
 import time
 import json
 import sacrebleu
+import re
 from google import genai
 from google.genai import types
 
@@ -12,6 +13,11 @@ LIMIT_SAMPLES = 20   # Total samples to evaluate
 BATCH_SIZE = 5       # Translates 5 sentences per API call
 REQUEST_DELAY = 7.0  # Seconds between batch requests
 
+def detok(text):
+    # same detokenizer used in evaluate.py so LSTM and LLM are scored identically
+    text = re.sub(r'\s+([.!?,;:\'")])', r'\1', text)
+    text = re.sub(r'([(])\s+', r'\1', text)
+    return text
 
 def build_batch_prompt(fr_batch, few_shot_examples=None):
     """Formats a batch of French sentences for structured translation."""
@@ -92,7 +98,10 @@ def run_evaluation(client, k_shots=0):
         time.sleep(REQUEST_DELAY)
 
     #compute SACREBLEU
-    bleu = sacrebleu.corpus_bleu(hypotheses, [en_references])
+    hyps_d = [detok(h) for h in hypotheses]
+    refs_d = [detok(r) for r in en_references]
+    bleu = sacrebleu.corpus_bleu(hyps_d, [refs_d])
+
     print(f"\nResult (k={k_shots}) BLEU Score: {bleu.score:.2f}")
     return bleu.score
 
