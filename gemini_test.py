@@ -9,9 +9,9 @@ from google.genai import types
 from data_pipeline import load_split
 
 MODEL_ID = "gemini-3.1-flash-lite"
-LIMIT_SAMPLES = 20   # Total samples to evaluate
-BATCH_SIZE = 5       # Translates 5 sentences per API call
-REQUEST_DELAY = 7.0  # Seconds between batch requests
+LIMIT_SAMPLES = 1000   # Total samples to evaluate
+BATCH_SIZE = 20       # Translates 5 sentences per API call
+REQUEST_DELAY = 2.0  # Seconds between batch requests
 
 def detok(text):
     # same detokenizer used in evaluate.py so LSTM and LLM are scored identically
@@ -97,6 +97,10 @@ def run_evaluation(client, k_shots=0):
         hypotheses.extend(translations)
         time.sleep(REQUEST_DELAY)
 
+    with open(f"gemini_k{k_shots}_outputs.txt", "w", encoding="utf-8") as f:
+        for h in hypotheses:
+            f.write(h + "\n")
+
     #compute SACREBLEU
     hyps_d = [detok(h) for h in hypotheses]
     refs_d = [detok(r) for r in en_references]
@@ -118,14 +122,14 @@ def main():
 
     #can remove this if not free tier
     print("\n[Cooldown] Waiting 60 seconds between experiment runs...")
-    time.sleep(60)
+    time.sleep(10)
 
     #few-shot (k = 3)
     bleu_few3 = run_evaluation(client, k_shots=3)
 
     #can remove this if not free tier
     print("\n[Cooldown] Waiting 60 seconds between experiment runs...")
-    time.sleep(60)
+    time.sleep(10)
 
     #k = 5
     bleu_few5 = run_evaluation(client, k_shots=5)
