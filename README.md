@@ -1,5 +1,8 @@
 # CP468 Course Project - Group 20
-Sequence-to-Sequence Modelling: LSTM vs LLM
+
+**Group Members: Kevin Cheng, Karl Richter, Geeran Balaranjan and Bisma Khan**
+
+**Sequence-to-Sequence Modelling: LSTM vs LLM**
 
 Task: Machine translation, French -> English, on the Multi30k dataset.
 We train an LSTM encoder-decoder with attention from scratch, run an
@@ -56,25 +59,25 @@ on CPU. Random seed is fixed at 42 throughout.
 ## Files
 
 Code:
-- fetch_data.py          download the dataset
-- data_pipeline.py       load / tokenize / build vocab / sacrebleu check
-- dataset.py             Dataset + padded batching
-- model.py               encoder / attention / decoder (use_attention flag)
-- training.py            train the attention model
-- train_ablation.py      train the no-attention model
-- translate.py           greedy-decode the test set (attention model)
-- translate_ablation.py  same for the no-attention model
-- evaluate.py            BLEU + per-sentence CSV (attention model)
-- evaluate_ablation.py   same for the no-attention model
-- lstm_length_analysis.py  BLEU by source sentence length
-- gemini_test.py         Gemini LLM baseline (two prompt variants)
+- <code>fetch_data.py</code>         download the dataset
+- <code>data_pipeline.py</code>       load / tokenize / build vocab / sacrebleu check
+- <code>dataset.py</code>             Dataset + padded batching
+- <code>model.py</code>               encoder / attention / decoder (use_attention flag)
+- <code>training.py</code>            train the attention model
+- <code>train_ablation.py</code>      train the no-attention model
+- <code>translate.py</code>           greedy-decode the test set (attention model)
+- <code>translate_ablation.py</code>  same for the no-attention model
+- <code>evaluate.py</code>            BLEU + per-sentence CSV (attention model)
+- <code>evaluate_ablation.py</code>   same for the no-attention model
+- <code>lstm_length_analysis.py</code>  BLEU by source sentence length
+- <code>gemini_test.py</code>         Gemini LLM baseline (two prompt variants)
 
 Generated (not committed):
-- best_model.pt, best_model_noattn.pt   trained weights
-- lstm_outputs.txt, lstm_noattn_outputs.txt   translations
-- lstm_eval.csv, lstm_noattn_eval.csv   per-sentence scores
-- gemini_k*_outputs.txt   Gemini translations
-- data/                   downloaded by fetch_data.py
+- <code>best_model.pt</code>, <code>best_model_noattn.pt</code>   trained weights
+- <code>lstm_outputs.txt</code>, <code>lstm_noattn_outputs.txt</code>   translations
+- <code>lstm_eval.csv</code>, <code>lstm_noattn_eval.csv</code>   per-sentence scores
+- <code>gemini_k*_outputs.txt</code>   Gemini translations
+- data/ downloaded by <code>fetch_data.py</code>
 
 ## Model
 
