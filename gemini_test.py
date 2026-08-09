@@ -9,7 +9,7 @@ from data_pipeline import load_split
 
 MODEL_ID = "gemini-3.1-flash-lite"
 #total samples to evaluate
-LIMIT_SAMPLES = 20
+LIMIT_SAMPLES = 1000
 #translates 5 sentences per API call       
 BATCH_SIZE = 5
 #seconds between batch requests           
