@@ -16,3 +16,10 @@ __pycache__/
 
 #environment (if any)
 venv
+
+# scratch / run logs
+gemini_testing*.txt
+*_testing*.txt
+
+# editor config
+.vscode/
