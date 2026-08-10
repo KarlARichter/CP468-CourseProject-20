@@ -1,0 +1,502 @@
+================================================================================
+Model Translation compareisons
+
+--------------------------------------------------------------------------------
+Sample 1:
+Source (FR)       : Un homme avec un chapeau orange regardant quelque chose.
+Reference (EN)    : A man in an orange hat starring at something.
+LSTM + Attention  : a man in an orange hat looking at something.
+LSTM No Attention : man in a hat hat looking at something.
+Gemini (k=0)      : A man with an orange hat looking at something.
+Gemini (k=5)      : A man with an orange hat looking at something.
+
+
+--------------------------------------------------------------------------------
+Sample 2:
+Source (FR)       : Un terrier de Boston court sur l'herbe verdoyante devant une clôture blanche.
+Reference (EN)    : A Boston Terrier is running on lush green grass in front of a white fence.
+LSTM + Attention  : a basketball player runs on the grass grass in a white fence.
+LSTM No Attention : a soccer player is running through the snow in front of a red..
+Gemini (k=0)      : A Boston terrier runs on the green grass in front of a white fence.
+Gemini (k=5)      : A Boston terrier is running on the green grass in front of a white fence.
+
+
+--------------------------------------------------------------------------------
+Sample 3:
+Source (FR)       : Une fille en tenue de karaté brisant un bâton avec un coup de pied.
+Reference (EN)    : A girl in karate uniform breaking a stick with a front kick.
+LSTM + Attention  : a girl in karate karate a a stick with a kick.
+LSTM No Attention : a girl in a karate uniform is a tennis ball with a tennis.
+Gemini (k=0)      : A girl in a karate outfit breaking a stick with a kick.
+Gemini (k=5)      : A girl in a karate outfit breaking a stick with a kick.
+
+
+--------------------------------------------------------------------------------
+Sample 4:
+Source (FR)       : Cinq personnes avec des vestes d'hiver et des casques sont debout dans la neige, avec des motoneiges en arrière-plan.
+Reference (EN)    : Five people wearing winter jackets and helmets stand in the snow, with snowmobiles in the background.
+LSTM + Attention  : five people in winter jackets and helmets are standing in the snow, with <unk> in the background.
+LSTM No Attention : five people wearing white and and black uniforms stand in a snow with with trees in the background.
+Gemini (k=0)      : Five people with winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+Gemini (k=5)      : Five people in winter jackets and helmets are standing in the snow, with snowmobiles in the background.
+
+
+--------------------------------------------------------------------------------
+Sample 5:
+Source (FR)       : Des gens réparent le toit d'une maison.
+Reference (EN)    : People are fixing the roof of a house.
+LSTM + Attention  : people are the the roof of a house.
+LSTM No Attention : people are gathered around a a of.
+Gemini (k=0)      : People are repairing the roof of a house.
+Gemini (k=5)      : People are repairing the roof of a house.
+
+
+--------------------------------------------------------------------------------
+Sample 6:
+Source (FR)       : Un homme en tenue claire photographie un groupe d'hommes portant des costumes sombres et des chapeaux, debout autour d'une femme vêtue d'une robe bustier.
+Reference (EN)    : A man in light colored clothing photographs a group of men wearing dark suits and hats standing around a woman dressed in a strapless gown.
+LSTM + Attention  : a man in a colorful outfit is a group of men wearing hats and hats standing around a woman dressed in a dress dress.
+LSTM No Attention : a man in a suit wearing a and a woman in a in a black dress, and a woman in a black suit.
+Gemini (k=0)      : A man in light clothing is photographing a group of men wearing dark suits and hats, standing around a woman dressed in a strapless gown.
+Gemini (k=5)      : A man in light clothing is photographing a group of men wearing dark suits and hats, standing around a woman dressed in a strapless gown.
+
+
+--------------------------------------------------------------------------------
+Sample 7:
+Source (FR)       : Un groupe de personnes debout devant un igloo.
+Reference (EN)    : A group of people standing in front of an igloo.
+LSTM + Attention  : a group of people standing outside of a..
+LSTM No Attention : a group of people standing outside front of a large building.
+Gemini (k=0)      : A group of people standing in front of an igloo.
+Gemini (k=5)      : A group of people standing in front of an igloo.
+
+
+--------------------------------------------------------------------------------
+Sample 8:
+Source (FR)       : Un garçon en uniforme rouge essaie d'éviter de sortir du marbre, tandis que le receveur en tenue bleue essaie de l'attraper.
+Reference (EN)    : A boy in a red uniform is attempting to avoid getting out at home plate, while the catcher in the blue uniform is attempting to catch him.
+LSTM + Attention  : a boy in a red uniform is trying to <unk> from his, while the catcher in blue uniform is trying to catch.
+LSTM No Attention : a boy in a red uniform is getting ready to throw the soccer while another player in the.
+Gemini (k=0)      : A boy in a red uniform tries to avoid stepping off the plate, while the catcher in a blue uniform tries to tag him.
+Gemini (k=5)      : A boy in a red uniform is trying to avoid getting out at home plate, while the catcher in blue gear is trying to tag him.
+
+
+--------------------------------------------------------------------------------
+Sample 9:
+Source (FR)       : Un gars travaille sur un bâtiment.
+Reference (EN)    : A guy works on a building.
+LSTM + Attention  : a guy is working on a building.
+LSTM No Attention : a guy is working on a building outside a building.
+Gemini (k=0)      : A guy is working on a building.
+Gemini (k=5)      : A guy is working on a building.
+
+
+--------------------------------------------------------------------------------
+Sample 10:
+Source (FR)       : Un homme en gilet est assis dans une chaise et tient des magazines.
+Reference (EN)    : A man in a vest is sitting in a chair and holding magazines.
+LSTM + Attention  : a man in a vest is sitting in a chair and holding magazines.
+LSTM No Attention : a man in a blue is standing in a room holding holding and and.
+Gemini (k=0)      : A man in a vest is sitting in a chair and holding magazines.
+Gemini (k=5)      : A man in a vest is sitting in a chair and holding magazines.
+
+
+--------------------------------------------------------------------------------
+Sample 11:
+Source (FR)       : Une mère et son jeune fils profitant d'une belle journée dehors.
+Reference (EN)    : A mother and her young song enjoying a beautiful day outside.
+LSTM + Attention  : a mother and son enjoying a beautiful day day.
+LSTM No Attention : a mother and son enjoying a day at the day.
+Gemini (k=0)      : A mother and her young son enjoying a beautiful day outside.
+Gemini (k=5)      : A mother and her young son enjoying a beautiful day outside.
+
+
+--------------------------------------------------------------------------------
+Sample 12:
+Source (FR)       : Des hommes jouant au volleyball, avec un joueur ratant le ballon mais avec les mains toujours en l'air.
+Reference (EN)    : Men playing volleyball, with one player missing the ball but hands still in the air.
+LSTM + Attention  : men playing volleyball, one player <unk> the ball with the ball with his hands.
+LSTM No Attention : men playing basketball in the air with one of them is the the ball in the background.
+Gemini (k=0)      : Men playing volleyball, with one player missing the ball but still with his hands in the air.
+Gemini (k=5)      : Men playing volleyball, with one player missing the ball but still having his hands in the air.
+
+
+--------------------------------------------------------------------------------
+Sample 13:
+Source (FR)       : Une femme tenant un plat de nourriture dans une cuisine.
+Reference (EN)    : A woman holding a bowl of food in a kitchen.
+LSTM + Attention  : a woman holding a dish of food in a kitchen.
+LSTM No Attention : a woman holding a food in kitchen kitchen in a kitchen.
+Gemini (k=0)      : A woman holding a dish of food in a kitchen.
+Gemini (k=5)      : A woman holding a dish of food in a kitchen.
+
+
+--------------------------------------------------------------------------------
+Sample 14:
+Source (FR)       : Un homme assis à une table chez lui, en train d'utiliser un outil.
+Reference (EN)    : Man sitting using tool at a table in his home.
+LSTM + Attention  : a man sitting at a table with his using a tool.
+LSTM No Attention : a man sitting at a table, while a a a a..
+Gemini (k=0)      : A man sitting at a table in his home, using a tool.
+Gemini (k=5)      : A man sitting at a table in his home, using a tool.
+
+
+--------------------------------------------------------------------------------
+Sample 15:
+Source (FR)       : Trois personnes sont assises dans une grotte.
+Reference (EN)    : Three people sit in a cave.
+LSTM + Attention  : three people sit sitting in a cave.
+LSTM No Attention : three people are sitting in a darkened room.
+Gemini (k=0)      : Three people are sitting in a cave.
+Gemini (k=5)      : Three people are sitting in a cave.
+
+
+--------------------------------------------------------------------------------
+Sample 16:
+Source (FR)       : Une fille avec une robe en jean marche sur une poutre d'équilibre surélevée.
+Reference (EN)    : A girl in a jean dress is walking along a raised balance beam.
+LSTM + Attention  : a girl in a denim dress walks down a <unk> beam.
+LSTM No Attention : a girl in a pink dress is on a a stone walkway.
+Gemini (k=0)      : A girl in a denim dress walks on a raised balance beam.
+Gemini (k=5)      : A girl in a denim dress is walking on a raised balance beam.
+
+
+--------------------------------------------------------------------------------
+Sample 17:
+Source (FR)       : Une blonde donnant la main à un gars dans le sable.
+Reference (EN)    : A blond holding hands with a guy in the sand.
+LSTM + Attention  : a blond girl hands hand a guy in the sand.
+LSTM No Attention : a mother is her her dog in the middle of a small..
+Gemini (k=0)      : A blonde girl holding hands with a guy in the sand.
+Gemini (k=5)      : A blonde woman holding hands with a guy in the sand.
+
+
+--------------------------------------------------------------------------------
+Sample 18:
+Source (FR)       : Une femme avec un pull gris et une casquette noire est debout et fait la queue dans un magasin.
+Reference (EN)    : A woman in a gray sweater and black baseball cap is standing in line at a shop.
+LSTM + Attention  : a woman in a gray sweater and black hat is standing and and at a store.
+LSTM No Attention : a woman in a gray shirt and black pants is a a book outside a coffee shop.
+Gemini (k=0)      : A woman in a grey sweater and a black cap is standing and waiting in line at a store.
+Gemini (k=5)      : A woman in a grey sweater and a black cap is standing and waiting in line at a store.
+
+
+--------------------------------------------------------------------------------
+Sample 19:
+Source (FR)       : La personne en maillot rayé fait de l'alpinisme.
+Reference (EN)    : The person in the striped shirt is mountain climbing.
+LSTM + Attention  : the person in the striped shirt is the..
+LSTM No Attention : the person in the blue shirt is taking a..
+Gemini (k=0)      : The person in a striped jersey is mountain climbing.
+Gemini (k=5)      : The person in the striped swimsuit is rock climbing.
+
+
+--------------------------------------------------------------------------------
+Sample 20:
+Source (FR)       : Deux hommes font semblant d'être des statues, tandis que des femmes regardent.
+Reference (EN)    : Two men pretend to be statutes while women look on.
+LSTM + Attention  : two men are looking at something, while women watch.
+LSTM No Attention : two men are wrestling while two are trying to other people are other people.
+Gemini (k=0)      : Two men are pretending to be statues, while women are watching.
+Gemini (k=5)      : Two men are pretending to be statues, while women are watching.
+
+
+--------------------------------------------------------------------------------
+Sample 21:
+Source (FR)       : Des gens debout devant un bâtiment.
+Reference (EN)    : People standing outside of a building.
+LSTM + Attention  : people standing outside a building.
+LSTM No Attention : people standing in front of a building.
+Gemini (k=0)      : People standing in front of a building.
+Gemini (k=5)      : People standing in front of a building.
+
+
+--------------------------------------------------------------------------------
+Sample 22:
+Source (FR)       : Une adolescente joue de la trompette sur le terrain pendant un match.
+Reference (EN)    : A teenager plays her trumpet on the field at a game.
+LSTM + Attention  : a girl plays playing the the field during a game during a game.
+LSTM No Attention : a girl plays playing playing on the playground on a playground game.
+Gemini (k=0)      : A teenage girl plays the trumpet on the field during a game.
+Gemini (k=5)      : A teenage girl plays the trumpet on the field during a game.
+
+
+--------------------------------------------------------------------------------
+Sample 23:
+Source (FR)       : Une femme fait un saut périlleux sur un trampoline sur la plage.
+Reference (EN)    : A woman does a somersault on a trampoline on the beach.
+LSTM + Attention  : a woman is doing a flip on a trampoline on the beach.
+LSTM No Attention : a woman is a handstand on a on on on the beach.
+Gemini (k=0)      : A woman does a somersault on a trampoline on the beach.
+Gemini (k=5)      : A woman performs a somersault on a trampoline on the beach.
+
+
+--------------------------------------------------------------------------------
+Sample 24:
+Source (FR)       : Un homme est debout près d'une série de jeux vidéo dans un bar.
+Reference (EN)    : A man is standing by a group of video games in a bar.
+LSTM + Attention  : a man is standing near a video of video games in a bar.
+LSTM No Attention : a man is standing in a of a a a a a a..
+Gemini (k=0)      : A man is standing near a series of video games in a bar.
+Gemini (k=5)      : A man is standing near a series of video games in a bar.
+
+
+--------------------------------------------------------------------------------
+Sample 25:
+Source (FR)       : Une femme utilise une perceuse tandis qu'un autre homme la prend en photo.
+Reference (EN)    : A woman uses a drill while another man takes her picture.
+LSTM + Attention  : a woman uses a drill while another man takes the photograph.
+LSTM No Attention : a woman is a a while another man looks on on a.
+Gemini (k=0)      : A woman is using a drill while another man takes her picture.
+Gemini (k=5)      : A woman is using a drill while another man takes her picture.
+
+
+--------------------------------------------------------------------------------
+Sample 26:
+Source (FR)       : Une femme en sweat rose et tablier, nettoyant une table avec une éponge.
+Reference (EN)    : A woman in a pink sweater and an apron, cleaning a table with a sponge.
+LSTM + Attention  : a woman in a pink sweater and apron, cleaning a table with a banner.
+LSTM No Attention : a woman in a pink shirt and a a a a a a a a a book.
+Gemini (k=0)      : A woman in a pink sweatshirt and apron, cleaning a table with a sponge.
+Gemini (k=5)      : A woman in a pink sweatshirt and apron, cleaning a table with a sponge.
+
+
+--------------------------------------------------------------------------------
+Sample 27:
+Source (FR)       : Un homme coupant les branches d'un arbre.
+Reference (EN)    : A man cutting branches of trees.
+LSTM + Attention  : a man cutting the branches of a tree.
+LSTM No Attention : a man cleaning the window of a building.
+Gemini (k=0)      : A man cutting branches off a tree.
+Gemini (k=5)      : A man cutting branches off of a tree.
+
+
+--------------------------------------------------------------------------------
+Sample 28:
+Source (FR)       : Un groupe de garçons asiatiques attendent que la viande soit cuite sur le barbecue.
+Reference (EN)    : Group of Asian boys wait for meat to cook over barbecue.
+LSTM + Attention  : a group of asian boys wait for the <unk> <unk> on the grill.
+LSTM No Attention : a group of asian boys are waiting to to to to the the.
+Gemini (k=0)      : A group of Asian boys waiting for the meat to cook on the barbecue.
+Gemini (k=5)      : A group of Asian boys are waiting for the meat to cook on the grill.
+
+
+--------------------------------------------------------------------------------
+Sample 29:
+Source (FR)       : Des femmes, portant des vêtements traditionnels, reproduisent leur mode de vie natal.
+Reference (EN)    : Women, wearing traditional clothing, are reenacting native life.
+LSTM + Attention  : women, wearing traditional clothing, <unk> their <unk> <unk> <unk> <unk>.
+LSTM No Attention : women wearing colorful costumes,,,,,,,, for a.
+Gemini (k=0)      : Women, wearing traditional clothing, recreating their native way of life.
+Gemini (k=5)      : Women, wearing traditional clothing, are recreating their native way of life.
+
+
+--------------------------------------------------------------------------------
+Sample 30:
+Source (FR)       : Un homme tient la tête d'un autre homme vers le bas et se prépare à lui donner un coup de poing au visage.
+Reference (EN)    : One man holds another man's head down and prepares to punch him in the face.
+LSTM + Attention  : a man holds the head of another man and his to to to take a to to a to to be a.
+LSTM No Attention : one man is to another man who is to be a a man who is holding a <unk> <unk> his face.
+Gemini (k=0)      : A man is holding another man's head down and preparing to punch him in the face.
+Gemini (k=5)      : A man is holding another man's head down and preparing to punch him in the face.
+
+
+--------------------------------------------------------------------------------
+Sample 31:
+Source (FR)       : Six personnes font du VTT dans un décor de jungle.
+Reference (EN)    : Six people ride mountain bikes through a jungle environment.
+LSTM + Attention  : six people are riding a a area area.
+LSTM No Attention : six people are riding through a outdoor raft.
+Gemini (k=0)      : Six people are mountain biking in a jungle setting.
+Gemini (k=5)      : Six people are mountain biking in a jungle setting.
+
+
+--------------------------------------------------------------------------------
+Sample 32:
+Source (FR)       : Deux filles blondes sont assises sur un rebord, sur une place bondée.
+Reference (EN)    : 2 blond girls are sitting on a ledge in a crowded plaza.
+LSTM + Attention  : two blond girls sit on a ledge, a a square square.
+LSTM No Attention : two blond girls are sitting on a bench outside a a.
+Gemini (k=0)      : Two blonde girls are sitting on a ledge in a crowded square.
+Gemini (k=5)      : Two blonde girls are sitting on a ledge in a crowded square.
+
+
+--------------------------------------------------------------------------------
+Sample 33:
+Source (FR)       : Un enfant éclabousse dans l'eau
+Reference (EN)    : A child is splashing in the water
+LSTM + Attention  : a child flies in the water water water
+LSTM No Attention : a child child in in water in the water on the beach.
+Gemini (k=0)      : A child is splashing in the water.
+Gemini (k=5)      : A child splashing in the water.
+
+
+--------------------------------------------------------------------------------
+Sample 34:
+Source (FR)       : Trois personnes sont assises à une table de pique-nique devant un bâtiment peint comme un Union Jack.
+Reference (EN)    : Three people sit at a picnic table outside of a building painted like a union jack.
+LSTM + Attention  : three people sit at a picnic table outside of a painted building as a <unk>..
+LSTM No Attention : three people sit at a table table a a table of a woman in front of a <unk>..
+Gemini (k=0)      : Three people are sitting at a picnic table in front of a building painted like a Union Jack.
+Gemini (k=5)      : Three people are sitting at a picnic table in front of a building painted like a Union Jack.
+
+
+--------------------------------------------------------------------------------
+Sample 35:
+Source (FR)       : Trois garçons sont debout sur une jetée en maillots de bain.
+Reference (EN)    : 3 boys are standing on a pier in their bathing suits.
+LSTM + Attention  : three boys are standing on a pier in swimming suits.
+LSTM No Attention : three boys are standing in a circle on a large mat.
+Gemini (k=0)      : Three boys are standing on a pier in swimsuits.
+Gemini (k=5)      : Three boys are standing on a pier in swimsuits.
+
+
+--------------------------------------------------------------------------------
+Sample 36:
+Source (FR)       : Un employé donne un sac à une femme tandis qu'elle regarde du poisson sur de la glace sur un marché de rue.
+Reference (EN)    : An employee is handing a woman a bag while she is browsing through fish on ice at a street market.
+LSTM + Attention  : a worker is a a woman while a looks on at the ice on a street market.
+LSTM No Attention : a photographer at a restaurant' s hand, the in a store in the middle of a busy city street.
+Gemini (k=0)      : An employee gives a bag to a woman while she looks at fish on ice at a street market.
+Gemini (k=5)      : An employee gives a bag to a woman as she looks at fish on ice at a street market.
+
+
+--------------------------------------------------------------------------------
+Sample 37:
+Source (FR)       : Une jolie femme joue de la harpe.
+Reference (EN)    : A pretty woman plays a harpsichord.
+LSTM + Attention  : a lady lady is playing the harp.
+LSTM No Attention : a woman woman is smiling at the camera.
+Gemini (k=0)      : A pretty woman plays the harp.
+Gemini (k=5)      : A pretty woman plays the harp.
+
+
+--------------------------------------------------------------------------------
+Sample 38:
+Source (FR)       : Devant un bâtiment, un garde de sécurité en uniforme situé derrière une clôture regarde l'objectif.
+Reference (EN)    : Outside a building, a uniformed security guard looks at the camera from behind a fence.
+LSTM + Attention  : in front of a building, a a guard guard, a a of a fence looks at the camera.
+LSTM No Attention : in front of a large building a large, and a a a a a a.
+Gemini (k=0)      : In front of a building, a uniformed security guard standing behind a fence looks at the camera.
+Gemini (k=5)      : In front of a building, a security guard in uniform located behind a fence looks at the lens.
+
+
+--------------------------------------------------------------------------------
+Sample 39:
+Source (FR)       : La jeune femme regarde la pizza.
+Reference (EN)    : The young lady is looking at the pizza.
+LSTM + Attention  : the young lady is looking at the..
+LSTM No Attention : the young lady is looking the window.
+Gemini (k=0)      : The young woman looks at the pizza.
+Gemini (k=5)      : The young woman looks at the pizza.
+
+
+--------------------------------------------------------------------------------
+Sample 40:
+Source (FR)       : Un homme torse nu en short pêche, debout sur des rochers.
+Reference (EN)    : A shirtless man in shorts is fishing while standing on some rocks.
+LSTM + Attention  : a shirtless man in shorts shorts, standing on rocks.
+LSTM No Attention : a shirtless man in blue shorts is standing on the beach playing the the.
+Gemini (k=0)      : A shirtless man in shorts fishes, standing on rocks.
+Gemini (k=5)      : A shirtless man in shorts is fishing, standing on rocks.
+
+
+--------------------------------------------------------------------------------
+Sample 41:
+Source (FR)       : Une fille vêtue d'un gilet de sauvetage flotte sur l'eau.
+Reference (EN)    : A girl wearing a life vest floats in water.
+LSTM + Attention  : a girl wearing a life life outfit is on water.
+LSTM No Attention : a girl wearing a blue bikini is is the water.
+Gemini (k=0)      : A girl wearing a life jacket is floating on the water.
+Gemini (k=5)      : A girl wearing a life jacket is floating on the water.
+
+
+--------------------------------------------------------------------------------
+Sample 42:
+Source (FR)       : Un homme en uniforme et un homme en chemise bleue sont debout devant un camion.
+Reference (EN)    : A man in uniform and a man in a blue shirt are standing in front of a truck.
+LSTM + Attention  : a man in a uniform and a man in a blue shirt are standing in front of a truck.
+LSTM No Attention : a man in a blue shirt and a man in front of a man in a.
+Gemini (k=0)      : A man in uniform and a man in a blue shirt are standing in front of a truck.
+Gemini (k=5)      : A man in uniform and a man in a blue shirt are standing in front of a truck.
+
+
+--------------------------------------------------------------------------------
+Sample 43:
+Source (FR)       : Des gens sont assis dans un train.
+Reference (EN)    : People sit inside a train.
+LSTM + Attention  : people sit on a train.
+LSTM No Attention : people are sitting in a restaurant eating.
+Gemini (k=0)      : People are sitting in a train.
+Gemini (k=5)      : People are sitting in a train.
+
+
+--------------------------------------------------------------------------------
+Sample 44:
+Source (FR)       : Un enfant se balance avec les pieds en l'air dans une forêt.
+Reference (EN)    : A kid swings with his feet up in the air in a forest.
+LSTM + Attention  : a child is with the feet in the air in a forest.
+LSTM No Attention : a child is with his in in in in a a.
+Gemini (k=0)      : A child is swinging with their feet in the air in a forest.
+Gemini (k=5)      : A child is swinging with their feet in the air in a forest.
+
+
+--------------------------------------------------------------------------------
+Sample 45:
+Source (FR)       : Un homme en T-shirt rouge entrant dans un établissement.
+Reference (EN)    : A man in a red shirt entering an establishment.
+LSTM + Attention  : a man in a red shirt is down in a garden.
+LSTM No Attention : a man in a red shirt is looking into the street.
+Gemini (k=0)      : A man in a red T-shirt entering an establishment.
+Gemini (k=5)      : A man in a red T-shirt entering an establishment.
+
+
+--------------------------------------------------------------------------------
+Sample 46:
+Source (FR)       : Deux hommes portant des maillots de bain sautent en l'air sur une plage moyennement peuplée.
+Reference (EN)    : Two men wearing swim trunks jump in the air at a moderately populated beach.
+LSTM + Attention  : two men wearing swim jump jumping in the air on a <unk> beach.
+LSTM No Attention : two men wearing yellow are jumping on the beach of a large of of.
+Gemini (k=0)      : Two men wearing swimsuits are jumping in the air on a moderately crowded beach.
+Gemini (k=5)      : Two men wearing swimsuits are jumping in the air on a moderately populated beach.
+
+
+--------------------------------------------------------------------------------
+Sample 47:
+Source (FR)       : Un bébé cuisine avec une autre personne.
+Reference (EN)    : A toddler is cooking with another person.
+LSTM + Attention  : a baby is with another person.
+LSTM No Attention : a baby is a a book with a adult.
+Gemini (k=0)      : A baby is cooking with another person.
+Gemini (k=5)      : A baby is cooking with another person.
+
+
+--------------------------------------------------------------------------------
+Sample 48:
+Source (FR)       : Une figure paternelle et deux enfants devant leur maison, faisant des activités de jardinage comme utiliser une binette dans l'herbe et planter un arbre.
+Reference (EN)    : A father-figure and two children outside their home doing yard work such as using a hoe on the grass and planting a tree.
+LSTM + Attention  : a <unk> <unk> and two children in front of their house, <unk> <unk> <unk> a a in the grass and a tree.
+LSTM No Attention : a lapse, two and and and and and and, with a in in the middle of a a, with a and and a a.
+Gemini (k=0)      : A father figure and two children in front of their house, doing gardening activities like using a hoe in the grass and planting a tree.
+Gemini (k=5)      : A father figure and two children in front of their house, doing gardening activities like using a hoe in the grass and planting a tree.
+
+
+--------------------------------------------------------------------------------
+Sample 49:
+Source (FR)       : Un homme cuisinant des aliments sur la cuisinière.
+Reference (EN)    : A man cooking food on the stove.
+LSTM + Attention  : a man cooking food on the stove.
+LSTM No Attention : a man selling food on on the subway.
+Gemini (k=0)      : A man cooking food on the stove.
+Gemini (k=5)      : A man cooking food on the stove.
+
+
+--------------------------------------------------------------------------------
+Sample 50:
+Source (FR)       : Un homme en jean à la plage jouant avec une balle rouge.
+Reference (EN)    : A man in jeans at the beach playing with a red ball.
+LSTM + Attention  : a man in jeans at the beach playing with a red ball.
+LSTM No Attention : a man in a trunks playing in a snow with a red..
+Gemini (k=0)      : A man in jeans at the beach playing with a red ball.
+Gemini (k=5)      : A man in jeans at the beach playing with a red ball.
+
