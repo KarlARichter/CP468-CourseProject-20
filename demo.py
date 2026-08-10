@@ -56,7 +56,7 @@ def main():
 
     # translate the demo sentences live
     print("-" * 60)
-    print("Live translations (French -> English):")
+    print("Live LSTM translations (French -> English):")
     print("-" * 60)
     for i in DEMO_INDICES:
         fr, ref = test[i]
@@ -74,7 +74,7 @@ def main():
     print("=" * 60)
     print("  LSTM with attention     BLEU 35.47")
     print("  LSTM without attention  BLEU 15.53   (ablation)")
-    print("  Gemini 3.1-flash-lite   BLEU 55.5    (pre-computed)")
+    print("  Gemini 3.1-flash-lite   BLEU 55.50   (pre-computed)")
     print("\n  Attention nearly doubles BLEU and cuts repetition 4x.")
     print("  The LLM leads on quality; the LSTM is tiny, free, and runs offline.")
     print("=" * 60)
