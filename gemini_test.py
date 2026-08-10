@@ -13,7 +13,7 @@ LIMIT_SAMPLES = 1000
 #translates 5 sentences per API call       
 BATCH_SIZE = 20
 #seconds between batch requests           
-REQUEST_DELAY = 7.0
+REQUEST_DELAY = 3.0
 
 
 def build_batch_prompt(fr_batch, few_shot_examples=None, variant=0):
@@ -107,8 +107,16 @@ def run_evaluation(client, k_shots=0, variant=0):
         hypotheses.extend(translations)
         time.sleep(REQUEST_DELAY)
 
+    # save this run's outputs, named by variant+shot, so files always match the printed score
+    out_name = f"gemini_v{variant}_k{k_shots}_outputs.txt"
+    with open(out_name, "w", encoding="utf-8") as f:
+        for h in hypotheses:
+            f.write(h + "\n")
+
+    blanks = sum(1 for h in hypotheses if h.strip() == "")
     bleu = sacrebleu.corpus_bleu(hypotheses, [en_references])
-    print(f"\nResult (Variant {variant}, k={k_shots}) BLEU Score: {bleu.score:.2f}")
+    print(f"\nResult (Variant {variant}, k={k_shots}) BLEU Score: {bleu.score:.2f}  "
+          f"(saved {out_name}, blanks: {blanks})")
     return bleu.score
 
 
