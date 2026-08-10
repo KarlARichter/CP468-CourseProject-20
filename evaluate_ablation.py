@@ -9,7 +9,6 @@ CSV_PATH = "lstm_noattn_eval.csv"
 
 def detok(text):
     # undo the tokenizer's punctuation spacing so BLEU is scored on clean text.
-    # every system (LSTM + LLM later) gets scored this way for a fair comparison.
     text = re.sub(r'\s+([.!?,;:\'")])', r'\1', text)
     text = re.sub(r'([(])\s+', r'\1', text)
     return text
@@ -44,13 +43,10 @@ def main():
     bleu = sacrebleu.corpus_bleu(hyps_d, [refs_d])
     print(f"corpus BLEU: {bleu.score:.2f}")
 
-    # per-sentence rows for the report's analysis
     rows = []
     for src, ref, hyp in zip(srcs, refs, hyps):
         sent_bleu = sacrebleu.sentence_bleu(detok(hyp), [detok(ref)]).score
         src_len = len(tokenize(src))
-        # count source french words that were rare/unknown in training english side
-        # (proxy for difficulty; real OOV check is on target, done below on ref)
         ref_toks = tokenize(ref)
         oov = sum(1 for t in ref_toks if t not in en_vocab.stoi)
         len_ratio = len(hyp.split()) / max(len(ref_toks), 1)

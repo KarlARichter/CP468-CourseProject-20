@@ -30,12 +30,12 @@ class BahdanauAttention(nn.Module):
 
     def forward(self, dec_h, enc_outputs, mask):
         # dec_h: (B, hid)  enc_outputs: (B, S, 2*hid)  mask: (B, S) True=real
-        dec = self.W(dec_h).unsqueeze(1)              # (B, 1, hid)
-        enc = self.U(enc_outputs)                     # (B, S, hid)
-        scores = self.v(torch.tanh(dec + enc)).squeeze(2)   # (B, S)
-        scores = scores.masked_fill(~mask, float("-inf"))   # ignore pad
-        weights = F.softmax(scores, dim=1)            # (B, S)
-        context = torch.bmm(weights.unsqueeze(1), enc_outputs).squeeze(1)  # (B, 2*hid)
+        dec = self.W(dec_h).unsqueeze(1)              
+        enc = self.U(enc_outputs)                     
+        scores = self.v(torch.tanh(dec + enc)).squeeze(2)  
+        scores = scores.masked_fill(~mask, float("-inf"))   
+        weights = F.softmax(scores, dim=1)          
+        context = torch.bmm(weights.unsqueeze(1), enc_outputs).squeeze(1)  
         return context
 
 
@@ -52,15 +52,15 @@ class Decoder(nn.Module):
 
     def forward(self, token, hidden, enc_outputs, mask):
         # token: (B,)  one step
-        emb = self.embedding(token).unsqueeze(1)      # (B, 1, emb)
+        emb = self.embedding(token).unsqueeze(1)      
         if self.use_attention:
-            dec_h = hidden[0].squeeze(0)              # (B, hid)
-            context = self.attn(dec_h, enc_outputs, mask)   # (B, 2*hid)
+            dec_h = hidden[0].squeeze(0)              
+            context = self.attn(dec_h, enc_outputs, mask)   
             rnn_in = torch.cat([emb, context.unsqueeze(1)], dim=2)
         else:
             rnn_in = emb
-        out, hidden = self.rnn(rnn_in, hidden)        # out: (B, 1, hid)
-        logits = self.fc_out(out.squeeze(1))          # (B, vocab)
+        out, hidden = self.rnn(rnn_in, hidden)        
+        logits = self.fc_out(out.squeeze(1))        
         return logits, hidden
 
 

@@ -9,8 +9,8 @@ from model import Seq2Seq, count_params
 EPOCHS = 10
 BATCH_SIZE = 64
 LR = 1e-3
-USE_ATTENTION = False              # <-- the only real change vs training.py
-SAVE_PATH = "best_model_noattn.pt" # <-- separate file so it can't overwrite the good one
+USE_ATTENTION = False              
+SAVE_PATH = "best_model_noattn.pt" #new path
 
 
 def evaluate(model, loader, criterion, device):
