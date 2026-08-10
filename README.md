@@ -15,8 +15,8 @@ Primary metric: BLEU (sacrebleu).
 |------------------------------|-------|
 | LSTM with attention          | 35.47 |
 | LSTM without attention       | 15.53 |
-| Gemini 3.1-flash-lite(Direct, k=5)| 55.25 |
-| Gemini 3.1-flash-lite(Persona, k=5)| 54.92 |
+| Gemini 3.1-flash-lite(Direct, k=5)| 55.53 |
+| Gemini 3.1-flash-lite(Persona, k=5)| 55.18 |
 
 ## Setup
 

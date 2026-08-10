@@ -67,7 +67,7 @@ def main():
         writer.writerows(rows)
     print(f"wrote per-sentence CSV to {CSV_PATH}")
 
-    # quick summary for sanity
+    # quick summary
     avg_len_ratio = sum(r["len_ratio"] for r in rows) / len(rows)
     n_repeat = sum(r["repeats"] for r in rows)
     n_oov = sum(1 for r in rows if r["ref_oov"] > 0)
