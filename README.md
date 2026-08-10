@@ -60,18 +60,19 @@ on CPU. Random seed is fixed at 42 throughout.
 ## Files
 
 Code:
-- <code>fetch_data.py</code>         download the dataset
-- <code>data_pipeline.py</code>       load / tokenize / build vocab / sacrebleu check
-- <code>dataset.py</code>             Dataset + padded batching
-- <code>model.py</code>               encoder / attention / decoder (use_attention flag)
-- <code>training.py</code>            train the attention model
-- <code>train_ablation.py</code>      train the no-attention model
-- <code>translate.py</code>           greedy-decode the test set (attention model)
-- <code>translate_ablation.py</code>  same for the no-attention model
-- <code>evaluate.py</code>            BLEU + per-sentence CSV (attention model)
-- <code>evaluate_ablation.py</code>   same for the no-attention model
+- <code>fetch_data.py</code>            download the dataset
+- <code>data_pipeline.py</code>         load / tokenize / build vocab / sacrebleu check
+- <code>dataset.py</code>               Dataset + padded batching
+- <code>model.py</code>                 encoder / attention / decoder (use_attention flag)
+- <code>training.py</code>              train the attention model
+- <code>train_ablation.py</code>        train the no-attention model
+- <code>translate.py</code>             greedy-decode the test set (attention model)
+- <code>translate_ablation.py</code>    same for the no-attention model
+- <code>evaluate.py</code>              BLEU + per-sentence CSV (attention model)
+- <code>evaluate_ablation.py</code>     same for the no-attention model
 - <code>lstm_length_analysis.py</code>  BLEU by source sentence length
-- <code>gemini_test.py</code>         Gemini LLM baseline (two prompt variants)
+- <code>gemini_test.py</code>           Gemini LLM baseline (two prompt variants)
+- <code>comparison.txt</code>           side-by-side LSTM vs LLM outputs, used for the qualitative analysis
 
 Generated (not committed):
 - <code>best_model.pt</code>, <code>best_model_noattn.pt</code>   trained weights
@@ -90,9 +91,9 @@ padding masked, gradient clipping 1.0, teacher forcing 0.5, greedy decoding.
 
 Parameters: 14,879,780 (attention), 11,994,660 (no attention).
 
-## Dataset
+## Dataset 
 
 Multi30k (Task 1), French-English. 29,000 train / 1,014 val / 1,000 test.
-Downloaded at runtime by fetch_data.py rather than committed. The text sits
-on top of the Flickr30k image dataset; both are provided for non-commercial
-research and education. We use only the text, not the images.
+Downloaded at runtime by fetch_data.py rather than committed.
+
+**https://github.com/multi30k/dataset**
