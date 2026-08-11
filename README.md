@@ -1,6 +1,6 @@
 # CP468 Course Project - Group 20
 **Demonstration Video Link**:
-<u>putlink</u>
+<u>https://www.youtube.com/watch?v=0axruagj8WA</u>
 
 **Group Members: Kevin Cheng, Karl Richter, Geeran Balaranjan and Bisma Khan**
 
@@ -74,7 +74,8 @@ Code:
 - <code>evaluate_ablation.py</code>     same for the no-attention model
 - <code>lstm_length_analysis.py</code>  BLEU by source sentence length
 - <code>gemini_test.py</code>           Gemini LLM baseline (two prompt variants)
-- <code>comparison.txt</code>           side-by-side LSTM vs LLM outputs, used for the qualitative analysis
+- <code>demo.py</code>                  runs the trained LSTM live on a few test sentences (used in demo video)
+- <code>comparison.txt</code>           side-by-side LSTM vs  LLM outputs, used for the qualitative analysis
 
 Generated (not committed):
 - <code>best_model.pt</code>, <code>best_model_noattn.pt</code>   trained weights
